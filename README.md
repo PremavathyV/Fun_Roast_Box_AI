@@ -15,6 +15,7 @@ An interactive AI-powered fun app 🤖✨ where users can either get a savage ro
 
 🛠 TypeScript for type safety
 
+
 **🛠 Tech Stack**
 
 Frontend: React + TypeScript + Vite

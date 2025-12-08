@@ -20,7 +20,7 @@ Built using **React, TypeScript, Vite, and Tailwind CSS** for a smooth and styli
 - **Frontend:** React + TypeScript + Vite  
 - **Styling:** Tailwind CSS + PostCSS  
 - **Config:** ESLint, Prettier  
-- **AI Logic:** Service layer inside `/src/services`
+- **AI Logic:** Service layer inside `/src/services`  
 
 ---
 
@@ -28,20 +28,19 @@ Built using **React, TypeScript, Vite, and Tailwind CSS** for a smooth and styli
 
 project/
 ├── src/
-│   ├── components/     # UI Components
-│   ├── services/       # AI logic (Roast/Compliment)
-│   ├── types/          # TypeScript types
-│   ├── utils/          # Helper functions
-│   ├── App.tsx         # Main App component
-│   ├── main.tsx        # Entry point
-│   └── index.css       # Global styles
+│ ├── components/ # UI Components
+│ ├── services/ # AI logic (Roast/Compliment)
+│ ├── types/ # TypeScript types
+│ ├── utils/ # Helper functions
+│ ├── App.tsx # Main App component
+│ ├── main.tsx # Entry point
+│ └── index.css # Global styles
 │
-├── index.html          # HTML template
-├── vite.config.ts      # Vite configuration
-├── tailwind.config.js  # Tailwind setup
-├── tsconfig.json       # TypeScript config
-└── package.json        # Dependencies
-
+├── index.html # HTML template
+├── vite.config.ts # Vite configuration
+├── tailwind.config.js # Tailwind setup
+├── tsconfig.json # TypeScript config
+└── package.json # Dependencies
 
 yaml
 Copy code
@@ -51,37 +50,42 @@ Copy code
 ## ⚙️ Installation
 
 ### 1️⃣ Clone the Repository
-```bash``
+```bash`
 git clone https://github.com/PremavathyV/Fun_Roast_Box_AI.git
 cd Fun_Roast_Box_AI
-2️⃣ Install Dependencies
+**2️⃣ Install Dependencies**
 bash
 Copy code
 npm install
-3️⃣ Run the Development Server
+**3️⃣ Run the Development Server**
 bash
 Copy code
 npm run dev
-4️⃣ Build for Production
+**4️⃣ Build for Production**
 bash
 Copy code
 npm run build
 
 
-🎮 Usage
+**🎮 Usage**
 Open the app in your browser
+
 Enter a name or text
+
 Choose Roast 🔥 or Compliment 🌸
+
 Instantly get a funny roast or a sweet compliment 😄
 
-📬 Contact
+**📬 Contact**
 Created with ❤️ by Prema
 
-If you like this project, feel free to connect with me!
+**🔗 LinkedIn: https://www.linkedin.com/in/premavathy-vijayan-921a39252
 
-🔗 LinkedIn: https://www.linkedin.com/in/premavathy-vijayan-921a39252
 💻 GitHub: https://github.com/PremavathyV
-📧 Email: vprema376@example.com
+
+📧 Email: vprema376@example.com**
 
 🔥 Note: Roasts are only for fun & entertainment – don’t take them seriously 😅
 
+yaml
+Copy code
